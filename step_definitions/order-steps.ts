@@ -7,7 +7,7 @@ import {
     DroneShipping, 
     IShippingCalculator, 
     IPaymentProcessor 
-} from './Actividad 1'; // Importación directa (mismo nivel de carpeta)
+} from '../src/Actividad1'; 
 
 // ==========================================
 // CLASES ESPÍA (MOCKS / SPIES) PARA PRUEBAS

@@ -1,0 +1,32 @@
+{
+  "name": "actividad-01-06",
+  "version": "1.0.0",
+  "description": "SOLID Refactoring & BDD Testing con Cucumber\r Este proyecto demuestra la aplicación práctica de los principios SOLID de diseño de software y su validación mediante pruebas de comportamiento (BDD) utilizando Cucumber y TypeScript.",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alejillo18/Actividad_1-06_POO.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Alejillo18/Actividad_1-06_POO/issues"
+  },
+  "homepage": "https://github.com/Alejillo18/Actividad_1-06_POO#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.0.0",
+    "@types/chai": "^5.2.3",
+    "@types/node": "^25.9.1",
+    "expect": "^30.4.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "chai": "^6.2.2"
+  }
+}
